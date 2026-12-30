@@ -1,0 +1,45 @@
+{
+  "documents": [
+    {
+      "document_id": "expense-policy",
+      "filename": "expense-policy.txt",
+      "text": "Expense policy: the daily meal allowance is $50. Receipts are required for reimbursement."
+    },
+    {
+      "document_id": "credential-policy",
+      "filename": "credential-policy.txt",
+      "text": "Credential policy: employees must rotate passwords every 90 days."
+    },
+    {
+      "document_id": "onboarding-guide",
+      "filename": "onboarding-guide.txt",
+      "text": "Onboarding guide: new hires complete orientation during their first week."
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "meal-allowance",
+      "question": "How much is the daily meal allowance?",
+      "relevant_document_ids": ["expense-policy"],
+      "support_phrase": "daily meal allowance is $50",
+      "expected_claim": "The daily meal allowance is $50.",
+      "expected_abstention": false
+    },
+    {
+      "case_id": "password-rotation",
+      "question": "How often must employees rotate passwords?",
+      "relevant_document_ids": ["credential-policy"],
+      "support_phrase": "rotate passwords every 90 days",
+      "expected_claim": "Employees must rotate passwords every 90 days.",
+      "expected_abstention": false
+    },
+    {
+      "case_id": "unknown-office",
+      "question": "Which office is located in Oslo?",
+      "relevant_document_ids": [],
+      "support_phrase": null,
+      "expected_claim": null,
+      "expected_abstention": true
+    }
+  ]
+}

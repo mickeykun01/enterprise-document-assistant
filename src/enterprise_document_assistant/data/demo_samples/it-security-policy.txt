@@ -1,0 +1,30 @@
+Fictional Example Company
+Information Security Policy
+
+Purpose and scope
+This fictional policy demonstrates common workplace security guidance. It
+applies to employees and contractors using company-managed accounts, devices,
+and information.
+
+Account protection
+Use a unique passphrase for each work account and enable multi-factor
+authentication wherever it is available. Never share passwords or
+authentication codes. Report suspected account compromise to the IT security
+team promptly so access can be reviewed.
+
+Device and data handling
+Keep company devices protected with a screen lock and install approved
+security updates. Store work information only in approved company services.
+Share files with the smallest appropriate audience and check recipients before
+sending sensitive material. Do not copy company data to personal storage.
+
+Recognizing and reporting incidents
+Treat unexpected credential requests, unusual attachments, and links that ask
+you to sign in as suspicious. Do not open a questionable attachment. Report
+suspected phishing, lost devices, or accidental disclosure to the IT security
+team using the established incident channel. Include the approximate time and
+relevant system, but do not forward passwords or authentication codes.
+
+Exceptions
+Requests for an exception should be reviewed by the responsible manager and
+security contact before the proposed process is used.

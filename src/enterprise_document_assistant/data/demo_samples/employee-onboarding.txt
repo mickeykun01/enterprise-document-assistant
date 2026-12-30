@@ -1,0 +1,29 @@
+Fictional Example Company
+Employee Onboarding Guide
+
+About this guide
+This guide describes a fictional onboarding process for demonstration purposes.
+It is not a real company's policy.
+
+Before your first day
+Your manager confirms your start date, role, and first-week schedule. The IT
+team prepares a company laptop and sends account setup instructions to your
+work email. Contact your manager if equipment or access details are missing.
+
+Your first day
+Review the employee handbook with your manager, set up multi-factor
+authentication, and confirm that you can access the approved collaboration and
+document tools. Store work files only in company-approved services. Ask your
+manager before requesting access to restricted systems.
+
+Your first 30 days
+Schedule introductory meetings with your immediate team, complete assigned
+security and privacy training, and agree on initial goals with your manager.
+Managers should review progress at the end of the first month and identify any
+additional training or access needs.
+
+Getting help
+For routine workplace questions, contact your manager or People Operations.
+For account or equipment problems, use the internal IT help channel. Do not
+include passwords, authentication codes, or sensitive customer information in
+a support request.
