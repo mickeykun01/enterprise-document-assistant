@@ -5,6 +5,7 @@ import { DocumentWorkspace } from './components/DocumentWorkspace'
 import { SettingsPage } from './components/SettingsPage'
 import { Sidebar } from './components/Sidebar'
 import { TeamPage } from './components/SectionPage'
+import { ReferencePage } from './components/ReferencePages'
 import {
   askDemoQuestion,
   createDemoSession,
@@ -713,8 +714,14 @@ function App() {
     setSavedAssistantWidth(defaultAssistantWidth)
   }
 
+  const isReferencePage =
+    activeNavigation === 'Documentation' ||
+    activeNavigation === 'Components' ||
+    activeNavigation === 'Tokens'
   const isDocumentPage =
-    activeNavigation !== 'Team' && activeNavigation !== 'Settings'
+    activeNavigation !== 'Team' &&
+    activeNavigation !== 'Settings' &&
+    !isReferencePage
   const usage = demoSnapshot
     ? {
         uploadsUsed: demoSnapshot.usage.uploads,
@@ -793,6 +800,13 @@ function App() {
         />
       ) : activeNavigation === 'Team' ? (
         <TeamPage
+          onMobileNavigationToggle={() =>
+            setMobileNavigationOpen((isOpen) => !isOpen)
+          }
+        />
+      ) : isReferencePage ? (
+        <ReferencePage
+          activeNavigation={activeNavigation}
           onMobileNavigationToggle={() =>
             setMobileNavigationOpen((isOpen) => !isOpen)
           }
